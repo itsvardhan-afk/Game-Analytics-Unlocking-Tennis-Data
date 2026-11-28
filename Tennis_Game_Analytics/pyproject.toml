@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tennis-game-analytics"
+version = "0.1.0"
+description = "Tennis data collection and analytics using SportRadar"
+requires-python = ">=3.10"
+dependencies = ["requests", "python-dotenv", "sqlalchemy"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
